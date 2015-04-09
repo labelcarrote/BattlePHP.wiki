@@ -2,7 +2,7 @@ Welcome to the BattlePHP wiki!
 
 ## Requirements 
 - PHP 5.4 / MySQL
-- Smarty or Box (currently included in the src/battle/lib folder, soon to be installed via composer)
+- Smarty or Brainy (currently included in the src/battle/lib folder, soon to be installed via composer)
 
 ## Installation
 - Download and unzip in your web directory
